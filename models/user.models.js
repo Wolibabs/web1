@@ -14,6 +14,28 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true,
   },
+  otpExpiry: {
+    type: Date,
+    required: false,
+  },
+  phoneNumber:{
+type: String,
+max: 11,
+min:11,
+required: false,
+  },
+  isVerified:{
+    type: Boolean,
+    default:false,
+  },
+  otp:{
+    type:String,
+    default:null,
+  },
+  profilePicture:{
+    type: String,
+    default: null,
+  },
   role: {
     type: String,
     required: true,
